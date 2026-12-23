@@ -1,6 +1,6 @@
 # Summer 2028 Finance Internships in California
 
-**30 open roles at 20 employers** · updated December 22, 2026
+**30 open roles at 20 employers** · updated December 23, 2026
 
 Summer 2028 finance internships in San Francisco, Los Angeles and the rest of California, for current sophomores (class of 2029).
 
