@@ -1,6 +1,6 @@
 # Summer 2028 Finance Internships in California
 
-**29 open roles at 19 employers** · updated December 23, 2026
+**29 open roles at 19 employers** · updated December 24, 2026
 
 Summer 2028 finance internships in San Francisco, Los Angeles and the rest of California, for current sophomores (class of 2029).
 
@@ -62,7 +62,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
