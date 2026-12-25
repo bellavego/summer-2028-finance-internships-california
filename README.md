@@ -2,7 +2,7 @@
 
 Summer 2028 finance internships in San Francisco, Los Angeles and the rest of California, for current sophomores (class of 2029).
 
-**29 open postings from 19 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california)
+**29 open postings from 19 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california)
 
 Jump to: [Closing soonest](#closing-soonest)
 
