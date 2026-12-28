@@ -6,7 +6,7 @@ Summer 2028 finance internships in San Francisco, Los Angeles and the rest of Ca
 
 **Every job here is free today.** When a new one is posted, members see its employer and link 3 days before it is free here: [see the matching page on BellAveGo](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-new). Membership is a 7-day trial, card needed, then $17 a month.
 
-**28 open postings from 19 employers on our board** · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.search)
+**28 open postings from 19 employers on our board** · updated December 27, 2026, once a day · [search and filter them](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.search)
 
 **Employers with the most open roles:** Citigroup (3), TD Securities (3), BMO Capital Markets (2), Lazard (2), MUFG (2), RBC Capital Markets (2). 17 postings state pay and 4 state a closing date.
 
