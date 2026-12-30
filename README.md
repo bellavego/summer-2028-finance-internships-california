@@ -1,5 +1,7 @@
 # Summer 2028 Finance Internships in California
 
+**[What graduation date do summer 2028 finance internships require?](https://www.bellavego.com/answers/summer-2028-internship-graduation-date?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.answer)** For a summer 2028 finance or investment banking internship, employers usually want a graduation date of December 2028 to June 2029, which is the class of 2029.
+
 Summer 2028 finance internships in San Francisco, Los Angeles and the rest of California, for current sophomores (class of 2029).
 
 **29 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-search).
