@@ -6,6 +6,8 @@ Summer 2028 finance internships in San Francisco, Los Angeles and the rest of Ca
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
 
+**Posted Jan 1: 4 summer 2028 programs at 3 employers.** Wells Fargo (2), Morgan Stanley (1), Nomura (1). [Open them free with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-opened).
+
 **Newest free jobs**
 
 - [2028 Summer Analyst - Strategic Advisory (San Francisco)](https://www.bellavego.com/jobs/pjt-partners-2028-summer-analyst-strategic-advisory-san-francisco-9ff81fa?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-free) · PJT Partners · San Francisco, CA · $120K yearly rate · posted Dec 18
