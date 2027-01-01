@@ -23,15 +23,9 @@ Jump to: [Investment banking (28)](#investment-banking-28) · [Private equity, c
 
 **Closest lists:** [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california)
 
-**[What graduation date do summer 2028 finance internships require?](https://www.bellavego.com/answers/summer-2028-internship-graduation-date?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.answer)** For a summer 2028 finance or investment banking internship, employers usually want a graduation date of December 2028 to June 2029, which is the class of 2029.
-
-**30 open postings from 21 employers on our board**.
-
-**Employers with the most open roles:** Citigroup (3), TD Securities (3), BMO Capital Markets (2), Lazard (2), MUFG (2), RBC Capital Markets (2). 18 postings state pay and 3 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-california/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**[What graduation date do summer 2028 finance internships require?](https://www.bellavego.com/answers/summer-2028-internship-graduation-date?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.answer)** For a summer 2028 finance or investment banking internship, employers usually want a graduation date of December 2028 to June 2029, which is the class of 2029.
 
 ## Investment banking (28)
 
@@ -72,6 +66,14 @@ Jump to: [Investment banking (28)](#investment-banking-28) · [Private equity, c
 |---|---|---|---|---|---|
 | [Ardian](https://www.bellavego.com/firms/ardian/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.firm) | [Secondaries & Primaries Intern - Summer 2028 / SF](https://www.bellavego.com/jobs/ardian-secondaries-primaries-intern-summer-2028-sf-15885af?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.role) | San Francisco, CA |  | Nov 22 | [Apply](https://www.bellavego.com/jobs/ardian-secondaries-primaries-intern-summer-2028-sf-15885af?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.apply) |
 | ICONIQ | [2028 Venture & Growth Summer Analyst](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.role) | San Francisco, CA | $121K | Oct 30 | [Apply](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.apply) |
+
+## This list in numbers
+
+**30 open postings from 21 employers on our board**.
+
+**Employers with the most open roles:** Citigroup (3), TD Securities (3), BMO Capital Markets (2), Lazard (2), MUFG (2), RBC Capital Markets (2). 18 postings state pay and 3 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships-california/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
