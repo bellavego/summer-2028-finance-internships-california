@@ -1,12 +1,14 @@
 # Summer 2028 Finance Internships in California
 
+**As of January 2, 2027, 29 summer 2028 finance internships in California are open and free to read here, at 20 employers, including Citigroup (3), TD Securities (3), BMO Capital Markets (2), Lazard (2) and MUFG (2).** The next closing date is January 2, 2027, at Harris Williams; the tables also hold 1 job past its closing date.
+
 Summer 2028 finance internships in San Francisco, Los Angeles and the rest of California, for current sophomores (class of 2029).
 
-**30 jobs free to read.** Updated January 2, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-search).
+Updated once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-account).** Free account with Google, no card. You need it to apply.
 
-**Posted Jan 1: 8 summer 2028 programs at 4 employers.** Goldman Sachs (4), Wells Fargo (2), Morgan Stanley (1), Nomura (1). [Open them free with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-opened) or [see the titles](#new-in-the-last-3-days-8).
+**Posted since Jan 1: 9 summer 2028 programs at 4 employers.** Goldman Sachs (5), Wells Fargo (2), Morgan Stanley (1), Nomura (1). [Open them free with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-opened) or [see the titles](#new-in-the-last-3-days-9).
 
 **Newest free jobs**
 
@@ -21,7 +23,7 @@ Summer 2028 finance internships in San Francisco, Los Angeles and the rest of Ca
 - **Jan 2** · [2028 M&A Summer Analyst / San Francisco](https://www.bellavego.com/jobs/harris-williams-2028-m-a-summer-analyst-san-francisco-b968bc7?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-closing) · Harris Williams · San Francisco, CA +1 · $110K yearly rate
 - **Jan 3** · [San Francisco - Technology Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-san-francisco-technology-summer-2028-internship-investment-banking-20642b7?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.top-closing) · BMO Capital Markets · San Francisco, CA · $110K yearly rate · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.closing-more)
 
-Jump to: [Investment banking (28)](#investment-banking-28) · [Private equity, credit and venture (2)](#private-equity-credit-and-venture-2) · [New in the last 3 days (8)](#new-in-the-last-3-days-8)
+Jump to: [Investment banking (28)](#investment-banking-28) · [Private equity, credit and venture (2)](#private-equity-credit-and-venture-2) · [New in the last 3 days (9)](#new-in-the-last-3-days-9)
 
 **Closest lists:** [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2027 Finance Internships in California](https://github.com/bellavego/summer-2027-finance-internships-california)
 
@@ -62,7 +64,7 @@ Jump to: [Investment banking (28)](#investment-banking-28) · [Private equity, c
 | [Lazard](https://www.bellavego.com/firms/lazard/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.firm) | [2028 Summer Analyst - San Francisco Technology](https://www.bellavego.com/jobs/lazard-2028-summer-analyst-san-francisco-technology-101b395?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.role) | San Francisco, CA | $120K | Oct 23 | [Apply](https://www.bellavego.com/jobs/lazard-2028-summer-analyst-san-francisco-technology-101b395?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.apply) |
 | [Lazard](https://www.bellavego.com/firms/lazard/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.firm) | [2028 Summer Analyst - San Francisco Healthcare](https://www.bellavego.com/jobs/lazard-2028-summer-analyst-san-francisco-healthcare-7c84047?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.role) | San Francisco, CA |  | Oct 23 | [Apply](https://www.bellavego.com/jobs/lazard-2028-summer-analyst-san-francisco-healthcare-7c84047?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.apply) |
 
-**4 newer jobs in this section** open to everyone within 3 days. With a free account you can apply now: [see them](#new-in-the-last-3-days-8).
+**4 newer jobs in this section** open to everyone within 3 days. With a free account you can apply now: [see them](#new-in-the-last-3-days-9).
 
 ## Private equity, credit and venture (2)
 
@@ -71,7 +73,7 @@ Jump to: [Investment banking (28)](#investment-banking-28) · [Private equity, c
 | [Ardian](https://www.bellavego.com/firms/ardian/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.firm) | [Secondaries & Primaries Intern - Summer 2028 / SF](https://www.bellavego.com/jobs/ardian-secondaries-primaries-intern-summer-2028-sf-15885af?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.role) | San Francisco, CA |  | Nov 22 | [Apply](https://www.bellavego.com/jobs/ardian-secondaries-primaries-intern-summer-2028-sf-15885af?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.apply) |
 | ICONIQ | [2028 Venture & Growth Summer Analyst](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.role) | San Francisco, CA | $121K | Oct 30 | [Apply](https://www.bellavego.com/jobs/iconiq-2028-venture-growth-summer-analyst-4483a12?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.apply) |
 
-## New in the last 3 days (8)
+## New in the last 3 days (9)
 
 These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **See it free** in a row opens that role: sign in with Google, no card.
 
@@ -84,11 +86,12 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | 2028 / Americas / San Francisco / FICC and Equities, Sales and Trading / Summer Analyst | San Francisco, CA | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked) · [See it free](https://www.bellavego.com/sign-up?role=49604b2&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked-trial) |
 | 2028 Markets Summer Analyst Program CA - Early Careers | Los Angeles, CA | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked) · [See it free](https://www.bellavego.com/sign-up?role=3af1ede&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked-trial) |
 | 2028 Commercial Real Estate Summer Analyst Program CA - Early Careers | San Francisco, CA +2 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/real-estate?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked) · [See it free](https://www.bellavego.com/sign-up?role=1ea365e&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked-trial) |
+| 2028 / Americas / Asset & Wealth Management, Financial Planning / Summer Analyst | Newport Beach, CA | [Opens Jan 5](https://www.bellavego.com/internships/2028-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked) · [See it free](https://www.bellavego.com/sign-up?role=73e2a00&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked-trial) |
 | 2028 / Americas / Asset & Wealth Management, Private Wealth Management / Summer Analyst | Los Angeles, San Francisco | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked) · [See it free](https://www.bellavego.com/sign-up?role=92bd5df&utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.locked-trial) |
 
 ## This list in numbers
 
-**39 open postings from 24 employers on our board** (38 different jobs; some are posted once per office).
+**40 open postings from 24 employers on our board** (39 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Citigroup (3), TD Securities (3), BMO Capital Markets (2), Lazard (2), MUFG (2), RBC Capital Markets (2). 22 postings state pay and 3 state a closing date.
 
@@ -111,7 +114,7 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2028-summer/san-francisco?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships-california&utm_content=summer-2028-finance-internships-california.trial). Free with a Google account, no card.
 
 ## Related lists
 
